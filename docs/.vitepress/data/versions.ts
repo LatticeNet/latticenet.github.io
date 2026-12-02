@@ -29,7 +29,7 @@ export type Component = {
   summary: string
 }
 
-export const SERVER_IMAGE_TAG = '0.2.3'
+export const SERVER_IMAGE_TAG = '0.2.4'
 
 export const COMPONENTS: Component[] = [
   {
@@ -43,7 +43,7 @@ export const COMPONENTS: Component[] = [
   {
     name: 'lattice-agent',
     repo: 'LatticeNet/lattice-node-agent',
-    version: 'v0.3.9',
+    version: 'v0.3.10',
     channel: 'stable',
     verify: 'latest-stable',
     link: '/guide/node-agent',
@@ -52,7 +52,7 @@ export const COMPONENTS: Component[] = [
   {
     name: 'lattice-sdk',
     repo: 'LatticeNet/lattice-sdk',
-    version: 'v0.2.23',
+    version: 'v0.2.24',
     channel: 'stable',
     verify: 'latest-stable',
     link: '/developers/',
@@ -64,7 +64,7 @@ export const COMPONENTS: Component[] = [
     // plugins would imply it goes through the same trust chain.
     name: '@latticenet/plugin-bridge',
     repo: 'LatticeNet/lattice-plugin-bridge',
-    version: 'v0.1.0',
+    version: 'v0.2.0',
     channel: 'stable',
     link: '/plugins/bridge',
     summary: 'The sandboxed postMessage channel a plugin UI uses to reach its own backend.',
@@ -90,7 +90,7 @@ export const PLUGINS: Plugin[] = [
     id: 'latticenet.sub-store',
     name: 'Sub-Store',
     repo: 'LatticeNet/lattice-plugin-sub-store',
-    version: '0.13.0',
+    version: '0.18.0',
     state: 'live',
     capabilities: [
       'http:egress',
@@ -107,7 +107,7 @@ export const PLUGINS: Plugin[] = [
     id: 'latticenet.vpn-core',
     name: 'VPN Core',
     repo: 'LatticeNet/lattice-plugin-vpn-core',
-    version: '0.8.0',
+    version: '0.11.0',
     state: 'live',
     capabilities: ['node:read', 'network:plan', 'network:apply', 'task:run'],
     summary: 'VLESS + REALITY profiles, lines, users, and usage reporting.',
@@ -117,7 +117,7 @@ export const PLUGINS: Plugin[] = [
     id: 'latticenet.netguard',
     name: 'NetGuard',
     repo: 'LatticeNet/lattice-plugin-netguard',
-    version: '0.1.0',
+    version: '0.2.0',
     state: 'live',
     capabilities: ['node:read', 'network:plan', 'network:apply', 'task:run'],
     summary: 'Reviewed firewall zones, groups and bindings with an adopt path.',
@@ -127,7 +127,7 @@ export const PLUGINS: Plugin[] = [
     id: 'latticenet.wireguard',
     name: 'WireGuard',
     repo: 'LatticeNet/lattice-plugin-wireguard',
-    version: '0.1.0',
+    version: '0.2.0',
     state: 'live',
     capabilities: ['node:read', 'network:plan', 'network:apply', 'task:run'],
     summary: 'WireGuard topology and device peers, planned before applied.',

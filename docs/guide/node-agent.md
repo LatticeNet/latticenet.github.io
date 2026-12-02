@@ -19,7 +19,7 @@ SHA256SUMS
 Install the matching architecture:
 
 ```sh
-VERSION=v0.3.9
+VERSION=v0.3.10
 ARCH=amd64
 curl -fsSL --proto '=https' --tlsv1.2 -O "https://github.com/LatticeNet/lattice-node-agent/releases/download/${VERSION}/lattice-agent-linux-${ARCH}"
 curl -fsSL --proto '=https' --tlsv1.2 -O "https://github.com/LatticeNet/lattice-node-agent/releases/download/${VERSION}/SHA256SUMS"
@@ -50,9 +50,9 @@ on that host.
 The dashboard Linux service command is intentionally one-line and Nezha-like:
 
 ```sh
-curl -fsSL --proto '=https' --tlsv1.2 'https://raw.githubusercontent.com/LatticeNet/lattice-node-agent/v0.3.9/scripts/install.sh' -o lattice-agent-install.sh \
+curl -fsSL --proto '=https' --tlsv1.2 'https://raw.githubusercontent.com/LatticeNet/lattice-node-agent/v0.3.10/scripts/install.sh' -o lattice-agent-install.sh \
   && chmod +x lattice-agent-install.sh \
-  && env LATTICE_SERVER='https://lattice.example.com' LATTICE_NODE_ID='gmami-jp1' LATTICE_NODE_TOKEN='<node-token>' LATTICE_AGENT_VERSION='v0.3.9' ./lattice-agent-install.sh
+  && env LATTICE_SERVER='https://lattice.example.com' LATTICE_NODE_ID='gmami-jp1' LATTICE_NODE_TOKEN='<node-token>' LATTICE_AGENT_VERSION='v0.3.10' ./lattice-agent-install.sh
 ```
 
 The installer is fetched from a stable release tag, and `LATTICE_AGENT_VERSION`
@@ -368,7 +368,7 @@ For the default service above:
 
 ```txt
 target version: 0.3.9
-binary URL: https://github.com/LatticeNet/lattice-node-agent/releases/download/v0.3.9/lattice-agent-linux-amd64
+binary URL: https://github.com/LatticeNet/lattice-node-agent/releases/download/v0.3.10/lattice-agent-linux-amd64
 SHA-256: value from SHA256SUMS
 install path: /opt/lattice/lattice-agent
 service name: lattice-agent.service
